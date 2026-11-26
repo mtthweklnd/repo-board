@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "repo-board",
+  "displayName": "Repo Board",
+  "version": "0.1.0",
+  "description": "Opinionated local-only Kanban workflow with Markdown work items, advisory guardrails, and a 0-context read-only review subagent.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show the current board status and flag any workflow hygiene issues",
+    "Draft a new story with testable acceptance criteria",
+    "Run an agent review on the active story"
+  ],
+  "keywords": [
+    "kanban",
+    "agile",
+    "stories",
+    "epics",
+    "workflow",
+    "code-review"
+  ]
+}

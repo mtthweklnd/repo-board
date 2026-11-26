@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Repo Board Kanban Logo">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="72" y1="31" x2="98" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle container (~10% transparent padding on all sides) -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#475569" stroke-width="2"/>
+
+  <!-- Two Kanban column rails -->
+  <rect x="26" y="26" width="34" height="76" rx="8" fill="#334155" fill-opacity="0.6"/>
+  <rect x="68" y="26" width="34" height="76" rx="8" fill="#334155" fill-opacity="0.6"/>
+
+  <!-- Column 1: Backlog / Active cards (blue) -->
+  <rect x="30" y="31" width="26" height="19" rx="5" fill="#60A5FA"/>
+  <rect x="30" y="55" width="26" height="17" rx="5" fill="#93C5FD"/>
+  <rect x="30" y="77" width="26" height="20" rx="5" fill="#3B82F6"/>
+
+  <!-- Column 2: Done / Reviewed cards (emerald with acceptance checkmark) -->
+  <rect x="72" y="31" width="26" height="26" rx="5" fill="url(#emerald)"/>
+  <path d="M79.5 44.2 L83.2 47.9 L90.8 40.0" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="72" y="62" width="26" height="20" rx="5" fill="#34D399" fill-opacity="0.85"/>
+</svg>
