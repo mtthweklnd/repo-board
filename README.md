@@ -5,8 +5,8 @@ An opinionated, local-only Antigravity plugin for Kanban-style Agile delivery an
 ## Included Components
 
 ### Skills
-- `/draft-story` — Draft a new story or refine an existing one in `docs/stories/` with observable, testable acceptance criteria.
-- `/create-slices` — Create or decompose an epic in `docs/epics/` into thin, independently deliverable vertical story slices.
+- `/draft-story` — Draft a new story or refine an existing one in `docs/stories/` with observable behavioral acceptance criteria (happy, error/edge, and negative cases), rationalized out-of-scope boundaries, and `[blocking]` / `[non-blocking]` open questions.
+- `/create-slices` — Shape a new or under-specified epic (problem framing, assumption testing, parked ideas) and decompose it into thin, independently deliverable vertical story slices in `docs/stories/`.
 - `/agent-review` — Resolve the active story and dispatch the 0-context read-only `agent-review` subagent for pre-code readiness or post-code acceptance audits.
 - `/board-status` — Summarize Kanban flow across `docs/epics/` and `docs/stories/` and surface flow hygiene warnings (WIP limits, missing criteria, stale items, broken links).
 

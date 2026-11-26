@@ -43,9 +43,9 @@ If `story_path` does not exist or cannot be read, return `Verdict: BLOCKED` expl
 Read `story_path` (and its linked epic or `related` items if referenced, plus relevant codebase files to spot hidden dependencies). Check for:
 
 1. **Frontmatter validity:** Required keys (`id`, `title`, `epic`, `status`, `related`, `updated`) present with a valid status (`backlog`, `ready`, `in-progress`, `review`, `done`).
-2. **Concrete Acceptance Criteria:** `## Acceptance Criteria` exists, contains Markdown checklist items (`- [ ]`), and every item is observable and pass/fail testable. Flag vague wording (e.g., "works well", "fast", "clean UI", "handles errors appropriately") as a **Blocker**.
-3. **Explicit Boundaries:** `## Out of Scope` is present and non-empty so scope creep can be detected later. Flag missing `## Out of Scope` as a **Warning** (or **Blocker** if the story scope is ambiguous).
-4. **Dependencies & Right-Sizing:** Flag hidden technical/story dependencies, unresolved open questions blocking implementation, or oversized scope that spans multiple independent features and should be split into smaller vertical slices.
+2. **Concrete Behavioral Acceptance Criteria:** `## Acceptance Criteria` exists, contains Markdown checklist items (`- [ ]`), and every item describes observable, pass/fail behavior rather than internal implementation. Flag vague wording (e.g., "works well", "fast", "clean UI", "handles errors appropriately") or implementation-prescriptive criteria that omit observable behavior as a **Blocker**. Flag criteria that cover only the happy path with no error, edge, or negative cases (when relevant to the behavior) as a **Warning**.
+3. **Explicit Boundaries:** `## Out of Scope` is present and non-empty with brief rationale for deferred items so scope creep can be detected later. Flag missing `## Out of Scope` as a **Warning** (or **Blocker** if the story scope is ambiguous), and flag out-of-scope entries lacking rationale as a **Warning**.
+4. **Dependencies, Open Questions & Right-Sizing:** Flag unresolved `[blocking]` open questions (or untagged open questions that block implementation) and hidden blocking dependencies as a **Blocker**; flag unresolved `[non-blocking]` questions as a **Warning** only if they leave behavior ambiguous. Flag oversized scope spanning multiple independent features that should be split into smaller vertical slices.
 
 ### Acceptance Gate (`mode: acceptance`)
 
