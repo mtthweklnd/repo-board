@@ -1,5 +1,9 @@
 # Repo Board
 
+<p align="center">
+  <img src="assets/logo.svg" alt="Repo Board" width="125" />
+</p>
+
 An opinionated, local-only Antigravity plugin for Kanban-style Agile delivery and the planning-to-code handoff. Work items live as versioned Markdown + YAML files directly under `docs/` in your repository—no external issue tracker or MCP integration required.
 
 ## Included Components
